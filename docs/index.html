@@ -98,12 +98,20 @@
             </thead>
             <tbody>
                 <tr>
-                    <td>26-11<br><small style="color:#666">Oct 28 – Nov 27, 2026</small></td>
-                    <td>47.4</td>
-                    <td>$7.58</td>
-                    <td>17,212</td>
+                    <td>26-12<br><small style="color:#666">Nov 28 – Dec 27, 2026</small></td>
+                    <td>83.6</td>
+                    <td>$13.38</td>
+                    <td>17,554</td>
                     <td>$0.16</td>
-                    <td class="negative">-85%</td>
+                    <td class="negative">-77%</td>
+                </tr>
+                <tr>
+                    <td>26-11<br><small style="color:#666">Oct 28 – Nov 27, 2026</small></td>
+                    <td>275.1</td>
+                    <td>$44.02</td>
+                    <td>17,506</td>
+                    <td>$0.16</td>
+                    <td class="negative">-13%</td>
                 </tr>
                 <tr>
                     <td>26-10<br><small style="color:#666">Sep 28 – Oct 27, 2026</small></td>
@@ -191,7 +199,7 @@
                     <td>$58.58</td>
                     <td>13,136</td>
                     <td>$0.16</td>
-                    <td class="negative">-10%</td>
+                    <td class=""></td>
                 </tr>
                 <tr>
                     <td>25-11<br><small style="color:#666">Oct 28 – Nov 27, 2025</small></td>
@@ -281,19 +289,11 @@
                     <td>$0.16</td>
                     <td class=""></td>
                 </tr>
-                <tr>
-                    <td>24-12<br><small style="color:#666">Nov 28 – Dec 27, 2024</small></td>
-                    <td>405.6</td>
-                    <td>$64.90</td>
-                    <td>8,175</td>
-                    <td>$0.16</td>
-                    <td class=""></td>
-                </tr>
             </tbody>
         </table>
         
         <div class="footer">
-            <p><strong>Last Updated:</strong> November 03, 2026 at 10:07 UTC</p>
+            <p><strong>Last Updated:</strong> December 04, 2026 at 02:49 UTC</p>
             <p><strong>Data Source:</strong> ElectraFi API</p>
             <p><strong>Billing cycle:</strong> Each period runs from the 28th through the 27th of the following month (labeled by ending month).</p>
             <p><strong>Y/Y:</strong> Year-over-year kWh vs the same billing period one year earlier</p>
@@ -302,7 +302,7 @@
     
     <script>
         const ctx = document.getElementById('kwhChart').getContext('2d');
-        const chartData = [{"date": "24-12", "period_range": "Nov 28 \u2013 Dec 27, 2024", "kwh": 405.6, "cost": 64.9, "odo": 8175.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-01", "period_range": "Dec 28, 2024 \u2013 Jan 27, 2025", "kwh": 387.0, "cost": 61.92, "odo": 8661.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-02", "period_range": "Jan 28 \u2013 Feb 27, 2025", "kwh": 298.1, "cost": 47.7, "odo": 9201.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-03", "period_range": "Feb 28 \u2013 Mar 27, 2025", "kwh": 215.4, "cost": 34.46, "odo": 9486.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-04", "period_range": "Mar 28 \u2013 Apr 27, 2025", "kwh": 167.3, "cost": 26.77, "odo": 9703.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-05", "period_range": "Apr 28 \u2013 May 27, 2025", "kwh": 246.2, "cost": 39.39, "odo": 10239.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-06", "period_range": "May 28 \u2013 Jun 27, 2025", "kwh": 278.8, "cost": 44.61, "odo": 10632.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-07", "period_range": "Jun 28 \u2013 Jul 27, 2025", "kwh": 129.4, "cost": 20.7, "odo": 10805.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-08", "period_range": "Jul 28 \u2013 Aug 27, 2025", "kwh": 258.9, "cost": 41.42, "odo": 11296.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-09", "period_range": "Aug 28 \u2013 Sep 27, 2025", "kwh": 201.6, "cost": 32.26, "odo": 11611.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-10", "period_range": "Sep 28 \u2013 Oct 27, 2025", "kwh": 327.1, "cost": 52.34, "odo": 12312.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-11", "period_range": "Oct 28 \u2013 Nov 27, 2025", "kwh": 316.7, "cost": 50.67, "odo": 12668.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-12", "period_range": "Nov 28 \u2013 Dec 27, 2025", "kwh": 366.1, "cost": 58.58, "odo": 13136.0, "cost_per_kwh": 0.16, "yoy": -10.0}, {"date": "26-01", "period_range": "Dec 28, 2025 \u2013 Jan 27, 2026", "kwh": 399.6, "cost": 63.94, "odo": 13892.0, "cost_per_kwh": 0.16, "yoy": 3.0}, {"date": "26-02", "period_range": "Jan 28 \u2013 Feb 27, 2026", "kwh": 394.2, "cost": 63.07, "odo": 14314.0, "cost_per_kwh": 0.16, "yoy": 32.0}, {"date": "26-03", "period_range": "Feb 28 \u2013 Mar 27, 2026", "kwh": 165.8, "cost": 26.53, "odo": 14477.0, "cost_per_kwh": 0.16, "yoy": -23.0}, {"date": "26-04", "period_range": "Mar 28 \u2013 Apr 27, 2026", "kwh": 297.3, "cost": 47.57, "odo": 14910.0, "cost_per_kwh": 0.16, "yoy": 78.0}, {"date": "26-05", "period_range": "Apr 28 \u2013 May 27, 2026", "kwh": 232.9, "cost": 37.26, "odo": 15168.0, "cost_per_kwh": 0.16, "yoy": -5.0}, {"date": "26-06", "period_range": "May 28 \u2013 Jun 27, 2026", "kwh": 73.7, "cost": 11.79, "odo": 15267.0, "cost_per_kwh": 0.16, "yoy": -74.0}, {"date": "26-07", "period_range": "Jun 28 \u2013 Jul 27, 2026", "kwh": 137.6, "cost": 22.02, "odo": 15591.64, "cost_per_kwh": 0.16, "yoy": 6.0}, {"date": "26-08", "period_range": "Jul 28 \u2013 Aug 27, 2026", "kwh": 114.0, "cost": 18.24, "odo": 15940.0, "cost_per_kwh": 0.16, "yoy": -56.0}, {"date": "26-09", "period_range": "Aug 28 \u2013 Sep 27, 2026", "kwh": 344.1, "cost": 55.06, "odo": 16519.0, "cost_per_kwh": 0.16, "yoy": 71.0}, {"date": "26-10", "period_range": "Sep 28 \u2013 Oct 27, 2026", "kwh": 371.8, "cost": 59.49, "odo": 17163.0, "cost_per_kwh": 0.16, "yoy": 14.0}, {"date": "26-11", "period_range": "Oct 28 \u2013 Nov 27, 2026", "kwh": 47.4, "cost": 7.58, "odo": 17212.0, "cost_per_kwh": 0.16, "yoy": -85.0}];
+        const chartData = [{"date": "25-01", "period_range": "Dec 28, 2024 \u2013 Jan 27, 2025", "kwh": 387.0, "cost": 61.92, "odo": 8661.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-02", "period_range": "Jan 28 \u2013 Feb 27, 2025", "kwh": 298.1, "cost": 47.7, "odo": 9201.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-03", "period_range": "Feb 28 \u2013 Mar 27, 2025", "kwh": 215.4, "cost": 34.46, "odo": 9486.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-04", "period_range": "Mar 28 \u2013 Apr 27, 2025", "kwh": 167.3, "cost": 26.77, "odo": 9703.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-05", "period_range": "Apr 28 \u2013 May 27, 2025", "kwh": 246.2, "cost": 39.39, "odo": 10239.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-06", "period_range": "May 28 \u2013 Jun 27, 2025", "kwh": 278.8, "cost": 44.61, "odo": 10632.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-07", "period_range": "Jun 28 \u2013 Jul 27, 2025", "kwh": 129.4, "cost": 20.7, "odo": 10805.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-08", "period_range": "Jul 28 \u2013 Aug 27, 2025", "kwh": 258.9, "cost": 41.42, "odo": 11296.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-09", "period_range": "Aug 28 \u2013 Sep 27, 2025", "kwh": 201.6, "cost": 32.26, "odo": 11611.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-10", "period_range": "Sep 28 \u2013 Oct 27, 2025", "kwh": 327.1, "cost": 52.34, "odo": 12312.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-11", "period_range": "Oct 28 \u2013 Nov 27, 2025", "kwh": 316.7, "cost": 50.67, "odo": 12668.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "25-12", "period_range": "Nov 28 \u2013 Dec 27, 2025", "kwh": 366.1, "cost": 58.58, "odo": 13136.0, "cost_per_kwh": 0.16, "yoy": null}, {"date": "26-01", "period_range": "Dec 28, 2025 \u2013 Jan 27, 2026", "kwh": 399.6, "cost": 63.94, "odo": 13892.0, "cost_per_kwh": 0.16, "yoy": 3.0}, {"date": "26-02", "period_range": "Jan 28 \u2013 Feb 27, 2026", "kwh": 394.2, "cost": 63.07, "odo": 14314.0, "cost_per_kwh": 0.16, "yoy": 32.0}, {"date": "26-03", "period_range": "Feb 28 \u2013 Mar 27, 2026", "kwh": 165.8, "cost": 26.53, "odo": 14477.0, "cost_per_kwh": 0.16, "yoy": -23.0}, {"date": "26-04", "period_range": "Mar 28 \u2013 Apr 27, 2026", "kwh": 297.3, "cost": 47.57, "odo": 14910.0, "cost_per_kwh": 0.16, "yoy": 78.0}, {"date": "26-05", "period_range": "Apr 28 \u2013 May 27, 2026", "kwh": 232.9, "cost": 37.26, "odo": 15168.0, "cost_per_kwh": 0.16, "yoy": -5.0}, {"date": "26-06", "period_range": "May 28 \u2013 Jun 27, 2026", "kwh": 73.7, "cost": 11.79, "odo": 15267.0, "cost_per_kwh": 0.16, "yoy": -74.0}, {"date": "26-07", "period_range": "Jun 28 \u2013 Jul 27, 2026", "kwh": 137.6, "cost": 22.02, "odo": 15591.64, "cost_per_kwh": 0.16, "yoy": 6.0}, {"date": "26-08", "period_range": "Jul 28 \u2013 Aug 27, 2026", "kwh": 114.0, "cost": 18.24, "odo": 15940.0, "cost_per_kwh": 0.16, "yoy": -56.0}, {"date": "26-09", "period_range": "Aug 28 \u2013 Sep 27, 2026", "kwh": 344.1, "cost": 55.06, "odo": 16519.0, "cost_per_kwh": 0.16, "yoy": 71.0}, {"date": "26-10", "period_range": "Sep 28 \u2013 Oct 27, 2026", "kwh": 371.8, "cost": 59.49, "odo": 17163.0, "cost_per_kwh": 0.16, "yoy": 14.0}, {"date": "26-11", "period_range": "Oct 28 \u2013 Nov 27, 2026", "kwh": 275.1, "cost": 44.02, "odo": 17506.0, "cost_per_kwh": 0.16, "yoy": -13.0}, {"date": "26-12", "period_range": "Nov 28 \u2013 Dec 27, 2026", "kwh": 83.6, "cost": 13.38, "odo": 17554.0, "cost_per_kwh": 0.16, "yoy": -77.0}];
 
         const monthLabels = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
         const yearColors = {

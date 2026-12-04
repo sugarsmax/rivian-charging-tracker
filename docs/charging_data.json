@@ -1,15 +1,6 @@
 {
-  "last_updated": "2026-11-03 10:07:55 UTC",
+  "last_updated": "2026-12-04 02:49:24 UTC",
   "data": [
-    {
-      "date": "24-12",
-      "period_range": "Nov 28 \u2013 Dec 27, 2024",
-      "kwh": 405.6,
-      "cost": 64.9,
-      "odo": 8175.0,
-      "cost_per_kwh": 0.16,
-      "yoy": null
-    },
     {
       "date": "25-01",
       "period_range": "Dec 28, 2024 \u2013 Jan 27, 2025",
@@ -116,7 +107,7 @@
       "cost": 58.58,
       "odo": 13136.0,
       "cost_per_kwh": 0.16,
-      "yoy": -10.0
+      "yoy": null
     },
     {
       "date": "26-01",
@@ -211,11 +202,20 @@
     {
       "date": "26-11",
       "period_range": "Oct 28 \u2013 Nov 27, 2026",
-      "kwh": 47.4,
-      "cost": 7.58,
-      "odo": 17212.0,
+      "kwh": 275.1,
+      "cost": 44.02,
+      "odo": 17506.0,
       "cost_per_kwh": 0.16,
-      "yoy": -85.0
+      "yoy": -13.0
+    },
+    {
+      "date": "26-12",
+      "period_range": "Nov 28 \u2013 Dec 27, 2026",
+      "kwh": 83.6,
+      "cost": 13.38,
+      "odo": 17554.0,
+      "cost_per_kwh": 0.16,
+      "yoy": -77.0
     }
   ]
 }
